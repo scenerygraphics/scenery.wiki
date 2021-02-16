@@ -2,5 +2,6 @@ Welcome to the scenery wiki!
 
 Content:
 
-- [Examples](Examples)
-- [How to build](Building)
+- [examples](Examples)
+- [how to build](Building)
+- [how to cite](Citation)
