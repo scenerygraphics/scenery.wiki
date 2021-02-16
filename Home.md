@@ -7,3 +7,4 @@ Content:
 - [docs](Documentation)
 - [examples](Examples)
 - [gpu compatibility table](GpuCompatibility), per GPU and OS
+- [how to import Scenery](Importing)
