@@ -11,3 +11,4 @@ Content:
 - [key bindings](KeyBindings)
 - [logging](Logging)
 - [renderer selection](Renderer)
+- [kwnown errors](Errors)
