@@ -74,7 +74,7 @@ allprojects {
 
 You can then use any commit from the repository as scenery version, e.g.:
 
-```groovy
+```kotlin
 dependencies {
     implementation("com.github.scenerygraphics:scenery:ff4c8ddd")
 }
