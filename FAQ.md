@@ -72,6 +72,7 @@ using a programming language to define the build shines particularly in this cas
 ### Does copying of Gradle-based dependencies (scenery) work the same way as maven-based dependencies, for a maven project (scenery-insitu or sciview)? When scenery was maven based, this was achievable by running mvn install dependency:copy-dependencies or by creating a fat-jar
 
 1) copy-dependencies
+
 add the following in your `build.gradle.kts`
 ```
 task("copy-dependencies", Copy::class) {
@@ -79,6 +80,7 @@ task("copy-dependencies", Copy::class) {
 }
 ```
 2) fat jar
+
 apply the [shadow plugin](https://plugins.gradle.org/plugin/com.github.johnrengelman.shadow)
 ```
 plugins {
