@@ -28,6 +28,8 @@ You don't, scenery is a sciview dependency, so ideally you'd like to add scenery
 
 This is called Composite Build in Gradle terms, [official docs](https://docs.gradle.org/current/userguide/composite_builds.html)
 
+Note: in order for this to work, you must use the `graphics.scenery` group for the corresponding binary dependency (instead the default jitpack one, that is `com.github.scenery`, Ulrik set a DNS remapping for that, so don't worry). This is necessary because for Gradle to perform automatically the substitution underneath the GAV (Group:Artifact:Version) must correspond (actually only GA).
+
 ![gif](https://github.com/elect86/mary/blob/master/gif/sciview+scenery.gif)
 
 ### How do I release a new version of my gradle project (scenery) to the SciJava maven server? (= previously running the release.sh script)
